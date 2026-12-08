@@ -4,6 +4,11 @@ Business Analyst based in West Haven, CT, turning data into decisions across bus
 
 I'm pursuing roles as a **Business Analyst**, **Marketing Analyst**, or **Supply Chain Analyst**.
 
+## Recently
+
+- Transportation analytics for the Port Authority of NY & NJ — 5.38M traffic records, seasonal baseline cut forecast RMSE by ~50%
+- Supply chain demand forecasting on public retail data, and marketing campaign analytics on public bank marketing data — both with runnable Python code and charts
+
 ## What I do
 
 - **Business Analytics** — Requirements gathering, stakeholder management, KPI reporting, and root-cause analysis that connect data to business outcomes.
